@@ -80,6 +80,8 @@ OAuth uses Authorization Code + PKCE and Dynamic Client Registration. Never past
 ## Live on Glama
 
 [![workopia-mcp MCP server](https://glama.ai/mcp/servers/workopia/workopia-mcp/badges/score.svg)](https://glama.ai/mcp/servers/workopia/workopia-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-workopia-workopia-mcp-6e9c1984/badge.svg)](https://www.tensorblock.co/mcp/servers/github-workopia-workopia-mcp-6e9c1984)
+
 
 ## Quota
 
